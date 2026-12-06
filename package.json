@@ -1,0 +1,39 @@
+{
+  "name": "mirage",
+  "version": "0.1.0",
+  "description": "Checks CLAUDE.md, AGENTS.md and other agent instruction files against the code, and shows you every line the code no longer agrees with.",
+  "type": "module",
+  "bin": {
+    "mirage": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "npm run build && node --test dist/__tests__/*.test.js"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "claude-code",
+    "agents-md",
+    "claude-md",
+    "lint",
+    "cli",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.5.0",
+    "typescript": "^7.0.2"
+  }
+}
